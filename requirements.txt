@@ -1,0 +1,6 @@
+streamlit
+av
+numpy
+python-dotenv
+google-genai
+streamlit-webrtc
